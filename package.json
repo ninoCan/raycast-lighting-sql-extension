@@ -6,8 +6,12 @@
   "icon": "extension-icon.png",
   "author": "ninocan",
   "license": "MIT",
-  "categories": ["Developer Tools"],
-  "platforms": ["macOS"],
+  "categories": [
+    "Developer Tools"
+  ],
+  "platforms": [
+    "macOS"
+  ],
   "commands": [
     {
       "name": "browse-sql",
@@ -23,6 +27,7 @@
     "lint:fix": "ray lint --fix",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
+    "import:snippets": "node scripts/import-snippets.mjs",
     "check": "npm run typecheck && npm test && npm run lint && npm run build"
   },
   "dependencies": {
@@ -35,7 +40,10 @@
     "eslint": "^9.0.0",
     "prettier": "^3.0.0",
     "tsx": "^4.0.0",
-    "typescript": "^5.0.0"
+    "typescript": "^5.0.0",
+    "yaml": "^2.9.1"
   },
-  "engines": { "node": ">=22.22.2" }
+  "engines": {
+    "node": ">=22.22.2"
+  }
 }

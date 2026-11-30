@@ -1,0 +1,1192 @@
+[
+  {
+    "trigger": ";d;",
+    "title": "DISTINCT",
+    "category": "Shorthands",
+    "template": "DISTINCT $|$"
+  },
+  {
+    "trigger": ";n;",
+    "title": "NULL",
+    "category": "Shorthands",
+    "template": "NULL"
+  },
+  {
+    "trigger": ";nn;",
+    "title": "NOT NULL",
+    "category": "Shorthands",
+    "template": "NOT NULL"
+  },
+  {
+    "trigger": ";ie;",
+    "title": "IF EXISTS",
+    "category": "Shorthands",
+    "template": "IF EXISTS"
+  },
+  {
+    "trigger": ";ine;",
+    "title": "IF NOT EXISTS",
+    "category": "Shorthands",
+    "template": "IF NOT EXISTS"
+  },
+  {
+    "trigger": ";btw;",
+    "title": "BETWEEN AND",
+    "category": "Shorthands",
+    "template": "BETWEEN $|$ AND"
+  },
+  {
+    "trigger": ";btws;",
+    "title": "BETWEEN SYMMETRIC AND",
+    "category": "Shorthands",
+    "template": "BETWEEN SYMMETRIC $|$ AND"
+  },
+  {
+    "trigger": ";l;",
+    "title": "LIKE ''",
+    "category": "Shorthands",
+    "template": "LIKE '$|$'"
+  },
+  {
+    "trigger": ";nl;",
+    "title": "NOT LIKE ''",
+    "category": "Shorthands",
+    "template": "NOT LIKE '$|$'"
+  },
+  {
+    "trigger": ";st;",
+    "title": "SIMILAR TO ''",
+    "category": "Shorthands",
+    "template": "SIMILAR TO '$|$'"
+  },
+  {
+    "trigger": ";nst;",
+    "title": "NOT SIMILAR TO ''",
+    "category": "Shorthands",
+    "template": "NOT SIMILAR TO '$|$'"
+  },
+  {
+    "trigger": ";in;",
+    "title": "IN ()",
+    "category": "Shorthands",
+    "template": "IN ($|$)"
+  },
+  {
+    "trigger": ";ex;",
+    "title": "EXISTS ( )",
+    "category": "Shorthands",
+    "template": "EXISTS (\n\t$|$\n)"
+  },
+  {
+    "trigger": ";some;",
+    "title": "SOME ( )",
+    "category": "Shorthands",
+    "template": "SOME (\n\t$|$\n)"
+  },
+  {
+    "trigger": ";and;",
+    "title": "AND ()",
+    "category": "Shorthands",
+    "template": "\n\tAND ($|$)"
+  },
+  {
+    "trigger": ";or;",
+    "title": "OR ()",
+    "category": "Shorthands",
+    "template": "\n\tOR ($|$)"
+  },
+  {
+    "trigger": ";coal;",
+    "title": "COALESCE(, )",
+    "category": "Functions",
+    "template": "COALESCE($|$, )"
+  },
+  {
+    "trigger": ";corr;",
+    "title": "CORR(, )",
+    "category": "Functions",
+    "template": "CORR($|$, )"
+  },
+  {
+    "trigger": ";cast;",
+    "title": "CAST( AS )",
+    "category": "Functions",
+    "template": "CAST($|$ AS )"
+  },
+  {
+    "trigger": ";round;",
+    "title": "ROUND(, 2)",
+    "category": "Functions",
+    "template": "ROUND($|$, 2)"
+  },
+  {
+    "trigger": ";greatest;",
+    "title": "GREATEST(, )",
+    "category": "Functions",
+    "template": "GREATEST($|$, )"
+  },
+  {
+    "trigger": ";least;",
+    "title": "LEAST(, )",
+    "category": "Functions",
+    "template": "LEAST($|$, )"
+  },
+  {
+    "trigger": ";sub;",
+    "title": "SUBSTRING( FROM FOR )",
+    "category": "Functions",
+    "template": "SUBSTRING($|$ FROM FOR )"
+  },
+  {
+    "trigger": ";substr;",
+    "title": "SUBSTRING(, , )",
+    "category": "Functions",
+    "template": "SUBSTRING($|$, , )"
+  },
+  {
+    "trigger": ";low;",
+    "title": "LOWER()",
+    "category": "Functions",
+    "template": "LOWER($|$)"
+  },
+  {
+    "trigger": ";upp;",
+    "title": "UPPER()",
+    "category": "Functions",
+    "template": "UPPER($|$)"
+  },
+  {
+    "trigger": ";incap;",
+    "title": "INITCAP()",
+    "category": "Functions",
+    "template": "INITCAP($|$)"
+  },
+  {
+    "trigger": ";len;",
+    "title": "LENGTH()",
+    "category": "Functions",
+    "template": "LENGTH($|$)"
+  },
+  {
+    "trigger": ";clen;",
+    "title": "CHAR_LENGTH()",
+    "category": "Functions",
+    "template": "CHAR_LENGTH($|$)"
+  },
+  {
+    "trigger": ";pos;",
+    "title": "POSITION('' IN )",
+    "category": "Functions",
+    "template": "POSITION('$|$' IN )"
+  },
+  {
+    "trigger": ";spos;",
+    "title": "STRPOS(, '')",
+    "category": "Functions",
+    "template": "STRPOS($|$, '')"
+  },
+  {
+    "trigger": ";left;",
+    "title": "LEFT(, )",
+    "category": "Functions",
+    "template": "LEFT($|$, )"
+  },
+  {
+    "trigger": ";right;",
+    "title": "RIGHT(, )",
+    "category": "Functions",
+    "template": "RIGHT($|$, )"
+  },
+  {
+    "trigger": ";regex;",
+    "title": "REGEXP_REPLACE(, , , )",
+    "category": "Functions",
+    "template": "REGEXP_REPLACE($|$, , , )"
+  },
+  {
+    "trigger": ";rep;",
+    "title": "REPLACE(, , )",
+    "category": "Functions",
+    "template": "REPLACE($|$, , )"
+  },
+  {
+    "trigger": ";rev;",
+    "title": "REVERSE()",
+    "category": "Functions",
+    "template": "REVERSE($|$)"
+  },
+  {
+    "trigger": ";trim;",
+    "title": "TRIM()",
+    "category": "Functions",
+    "template": "TRIM()"
+  },
+  {
+    "trigger": ";rtrim;",
+    "title": "RTRIM(, )",
+    "category": "Functions",
+    "template": "RTRIM($|$, )"
+  },
+  {
+    "trigger": ";ltrim;",
+    "title": "LTRIM(, )",
+    "category": "Functions",
+    "template": "LTRIM($|$, )"
+  },
+  {
+    "trigger": ";lpad;",
+    "title": "LPAD(, )",
+    "category": "Functions",
+    "template": "LPAD($|$, )"
+  },
+  {
+    "trigger": ";rpad;",
+    "title": "RPAD(, )",
+    "category": "Functions",
+    "template": "RPAD($|$, )"
+  },
+  {
+    "trigger": ";sa;",
+    "title": "STRING_AGG(, )",
+    "category": "Functions",
+    "template": "STRING_AGG($|$, )"
+  },
+  {
+    "trigger": ";any;",
+    "title": "ANY ()",
+    "category": "Functions",
+    "template": "ANY ($|$)"
+  },
+  {
+    "trigger": ";contains;",
+    "title": "@> ARRAY['']",
+    "category": "Functions",
+    "template": "@> ARRAY['$|$']"
+  },
+  {
+    "trigger": ";extr;",
+    "title": "EXTRACT( FROM )",
+    "category": "Date & Time",
+    "template": "EXTRACT($|$ FROM )"
+  },
+  {
+    "trigger": ";dtrunc;",
+    "title": "DATE_TRUNC('', )",
+    "category": "Date & Time",
+    "template": "DATE_TRUNC('$|$', )"
+  },
+  {
+    "trigger": ";inter;",
+    "title": "INTERVAL ''",
+    "category": "Date & Time",
+    "template": "INTERVAL '$|$'"
+  },
+  {
+    "trigger": ";date;",
+    "title": "DATE ''",
+    "category": "Date & Time",
+    "template": "DATE '$|$'"
+  },
+  {
+    "trigger": ";ts;",
+    "title": "TIMESTAMP ''",
+    "category": "Date & Time",
+    "template": "TIMESTAMP '$|$'"
+  },
+  {
+    "trigger": ";tsz;",
+    "title": "TIMESTAMPTZ ''",
+    "category": "Date & Time",
+    "template": "TIMESTAMPTZ '$|$'"
+  },
+  {
+    "trigger": ";time;",
+    "title": "TIME ''",
+    "category": "Date & Time",
+    "template": "TIME '$|$'"
+  },
+  {
+    "trigger": ";ol;",
+    "title": "OVERLAPS ('', )",
+    "category": "Date & Time",
+    "template": "OVERLAPS ('$|$', )"
+  },
+  {
+    "trigger": ";age;",
+    "title": "AGE()",
+    "category": "Date & Time",
+    "template": "AGE($|$)"
+  },
+  {
+    "trigger": ";case;",
+    "title": "CASE END",
+    "category": "Conditionals",
+    "template": "CASE $|$\nEND"
+  },
+  {
+    "trigger": ";caseas;",
+    "title": "CASE END AS",
+    "category": "Conditionals",
+    "template": "CASE $|$\nEND AS"
+  },
+  {
+    "trigger": ";when;",
+    "title": "WHEN THEN",
+    "category": "Conditionals",
+    "template": "WHEN $|$ THEN"
+  },
+  {
+    "trigger": ";with;",
+    "title": "WITH AS ( )",
+    "category": "Query Clauses",
+    "template": "WITH $|$ AS (\n\t\n)"
+  },
+  {
+    "trigger": ";as;",
+    "title": ", AS ( )",
+    "category": "Query Clauses",
+    "template": ",\n$|$ AS (\n\t\n)"
+  },
+  {
+    "trigger": ";s;",
+    "title": "SELECT",
+    "category": "Query Clauses",
+    "template": "SELECT $|$"
+  },
+  {
+    "trigger": ";f;",
+    "title": "FROM",
+    "category": "Query Clauses",
+    "template": "FROM $|$"
+  },
+  {
+    "trigger": ";sf;",
+    "title": "SELECT FROM AS",
+    "category": "Query Clauses",
+    "template": "SELECT\n\nFROM $|$ AS"
+  },
+  {
+    "trigger": ";w;",
+    "title": "WHERE",
+    "category": "Query Clauses",
+    "template": "WHERE $|$"
+  },
+  {
+    "trigger": ";h;",
+    "title": "HAVING",
+    "category": "Query Clauses",
+    "template": "HAVING $|$"
+  },
+  {
+    "trigger": ";ob;",
+    "title": "ORDER BY",
+    "category": "Query Clauses",
+    "template": "ORDER BY $|$"
+  },
+  {
+    "trigger": ";obd;",
+    "title": "ORDER BY DESC",
+    "category": "Query Clauses",
+    "template": "ORDER BY $|$ DESC"
+  },
+  {
+    "trigger": ";oba;",
+    "title": "ORDER BY ASC",
+    "category": "Query Clauses",
+    "template": "ORDER BY $|$ ASC"
+  },
+  {
+    "trigger": ";sample;",
+    "title": "TABLESAMPLE SYSTEM ()",
+    "category": "Sampling",
+    "template": "TABLESAMPLE SYSTEM ($|$)"
+  },
+  {
+    "trigger": ";rsample;",
+    "title": "TABLESAMPLE SYSTEM () REPEATABLE()",
+    "category": "Sampling",
+    "template": "TABLESAMPLE SYSTEM ($|$) REPEATABLE()"
+  },
+  {
+    "trigger": ";berm;",
+    "title": "TABLESAMPLE BERNOULLI ()",
+    "category": "Sampling",
+    "template": "TABLESAMPLE BERNOULLI ($|$)"
+  },
+  {
+    "trigger": ";rberm;",
+    "title": "TABLESAMPLE BERNOULLI () REPEATABLE()",
+    "category": "Sampling",
+    "template": "TABLESAMPLE BERNOULLI ($|$) REPEATABLE()"
+  },
+  {
+    "trigger": ";gb;",
+    "title": "GROUP BY",
+    "category": "Aggregates",
+    "template": "GROUP BY $|$"
+  },
+  {
+    "trigger": ";cube;",
+    "title": "CUBE(, )",
+    "category": "Aggregates",
+    "template": "CUBE($|$, )"
+  },
+  {
+    "trigger": ";roll;",
+    "title": "ROLLUP()",
+    "category": "Aggregates",
+    "template": "ROLLUP($|$)"
+  },
+  {
+    "trigger": ";gs;",
+    "title": "GROUPING SETS( )",
+    "category": "Aggregates",
+    "template": "GROUPING SETS(\n$|$\n)"
+  },
+  {
+    "trigger": ";count;",
+    "title": "COUNT()",
+    "category": "Aggregates",
+    "template": "COUNT($|$)"
+  },
+  {
+    "trigger": ";countas;",
+    "title": "COUNT() AS",
+    "category": "Aggregates",
+    "template": "COUNT($|$) AS"
+  },
+  {
+    "trigger": ";sum;",
+    "title": "SUM()",
+    "category": "Aggregates",
+    "template": "SUM($|$)"
+  },
+  {
+    "trigger": ";sumas;",
+    "title": "SUM() AS",
+    "category": "Aggregates",
+    "template": "SUM($|$) AS"
+  },
+  {
+    "trigger": ";avg;",
+    "title": "AVG()",
+    "category": "Aggregates",
+    "template": "AVG($|$)"
+  },
+  {
+    "trigger": ";avgas;",
+    "title": "AVG() AS",
+    "category": "Aggregates",
+    "template": "AVG($|$) AS"
+  },
+  {
+    "trigger": ";max;",
+    "title": "MAX()",
+    "category": "Aggregates",
+    "template": "MAX($|$)"
+  },
+  {
+    "trigger": ";maxas;",
+    "title": "MAX() AS",
+    "category": "Aggregates",
+    "template": "MAX($|$) AS"
+  },
+  {
+    "trigger": ";min;",
+    "title": "MIN()",
+    "category": "Aggregates",
+    "template": "MIN($|$)"
+  },
+  {
+    "trigger": ";minas;",
+    "title": "MIN() AS",
+    "category": "Aggregates",
+    "template": "MIN($|$) AS"
+  },
+  {
+    "trigger": ";std;",
+    "title": "STDDEV()",
+    "category": "Aggregates",
+    "template": "STDDEV($|$)"
+  },
+  {
+    "trigger": ";stdas;",
+    "title": "STDDEV() AS",
+    "category": "Aggregates",
+    "template": "STDDEV($|$) AS"
+  },
+  {
+    "trigger": ";mode;",
+    "title": "MODE() WITHIN GROUP (ORDER BY )",
+    "category": "Aggregates",
+    "template": "MODE() WITHIN GROUP (ORDER BY $|$)"
+  },
+  {
+    "trigger": ";percont;",
+    "title": "PERCENTILE_CONT() WITHIN GROUP (ORDER BY )",
+    "category": "Aggregates",
+    "template": "PERCENTILE_CONT($|$) WITHIN GROUP (ORDER BY )"
+  },
+  {
+    "trigger": ";perdisc;",
+    "title": "PERCENTILE_DISC() WITHIN GROUP (ORDER BY )",
+    "category": "Aggregates",
+    "template": "PERCENTILE_DISC($|$) WITHIN GROUP (ORDER BY )"
+  },
+  {
+    "trigger": ";filter;",
+    "title": "FILTER (WHERE ) AS",
+    "category": "Aggregates",
+    "template": "FILTER (WHERE $|$) AS "
+  },
+  {
+    "trigger": ";win;",
+    "title": "WINDOW AS ()",
+    "category": "Window Functions",
+    "template": "WINDOW $|$ AS ()"
+  },
+  {
+    "trigger": ";over;",
+    "title": "OVER()",
+    "category": "Window Functions",
+    "template": "OVER($|$)"
+  },
+  {
+    "trigger": ";pb;",
+    "title": "PARTITION BY",
+    "category": "Window Functions",
+    "template": "PARTITION BY "
+  },
+  {
+    "trigger": ";rnum;",
+    "title": "ROW_NUMBER() OVER() AS",
+    "category": "Window Functions",
+    "template": "ROW_NUMBER() OVER($|$) AS"
+  },
+  {
+    "trigger": ";rank;",
+    "title": "RANK() OVER() AS",
+    "category": "Window Functions",
+    "template": "RANK() OVER($|$) AS"
+  },
+  {
+    "trigger": ";drank;",
+    "title": "DENSE_RANK() OVER() AS",
+    "category": "Window Functions",
+    "template": "DENSE_RANK() OVER($|$) AS"
+  },
+  {
+    "trigger": ";perrank;",
+    "title": "PERCENT_RANK() OVER()",
+    "category": "Window Functions",
+    "template": "PERCENT_RANK() OVER($|$)"
+  },
+  {
+    "trigger": ";cumdist;",
+    "title": "CUME_DIST() OVER()",
+    "category": "Window Functions",
+    "template": "CUME_DIST() OVER($|$)"
+  },
+  {
+    "trigger": ";first;",
+    "title": "FIRST_VALUE() OVER() AS",
+    "category": "Window Functions",
+    "template": "FIRST_VALUE($|$) OVER() AS"
+  },
+  {
+    "trigger": ";last;",
+    "title": "LAST_VALUE() OVER() AS",
+    "category": "Window Functions",
+    "template": "LAST_VALUE($|$) OVER() AS"
+  },
+  {
+    "trigger": ";lag;",
+    "title": "LAG() OVER() AS",
+    "category": "Window Functions",
+    "template": "LAG($|$) OVER() AS"
+  },
+  {
+    "trigger": ";lead;",
+    "title": "LEAD() OVER() AS",
+    "category": "Window Functions",
+    "template": "LEAD($|$) OVER() AS"
+  },
+  {
+    "trigger": ";ntile;",
+    "title": "NTILE() OVER() AS",
+    "category": "Window Functions",
+    "template": "NTILE($|$) OVER() AS"
+  },
+  {
+    "trigger": ";nvalue;",
+    "title": "NTH_VALUE(, ) OVER() AS",
+    "category": "Window Functions",
+    "template": "NTH_VALUE($|$, ) OVER() AS"
+  },
+  {
+    "trigger": ";rowb;",
+    "title": "ROWS BETWEEN AND",
+    "category": "Window Frames",
+    "template": "ROWS BETWEEN $|$ AND"
+  },
+  {
+    "trigger": ";ranb;",
+    "title": "RANGE BETWEEN AND",
+    "category": "Window Frames",
+    "template": "RANGE BETWEEN $|$ AND"
+  },
+  {
+    "trigger": ";prec;",
+    "title": "PRECEDING",
+    "category": "Window Frames",
+    "template": "$|$ PRECEDING"
+  },
+  {
+    "trigger": ";unprec;",
+    "title": "UNBOUNDED PRECEDING",
+    "category": "Window Frames",
+    "template": "UNBOUNDED PRECEDING"
+  },
+  {
+    "trigger": ";foll;",
+    "title": "FOLLOWING",
+    "category": "Window Frames",
+    "template": "$|$ FOLLOWING"
+  },
+  {
+    "trigger": ";unfoll;",
+    "title": "UNBOUNDED FOLLOWING",
+    "category": "Window Frames",
+    "template": "UNBOUNDED FOLLOWING"
+  },
+  {
+    "trigger": ";cr;",
+    "title": "CURRENT ROW",
+    "category": "Window Frames",
+    "template": "CURRENT ROW"
+  },
+  {
+    "trigger": ";cg;",
+    "title": "CURRENT GROUP",
+    "category": "Window Frames",
+    "template": "CURRENT GROUP",
+    "note": "Legacy CURRENT GROUP wording; not a PostgreSQL window-frame bound."
+  },
+  {
+    "trigger": ";po;",
+    "title": "PARTITION OF FOR VALUES FROM () TO ()",
+    "category": "Window Frames",
+    "template": "PARTITION OF $|$\nFOR VALUES FROM () TO ()"
+  },
+  {
+    "trigger": ";ij;",
+    "title": "INNER JOIN AS ON",
+    "category": "Joins & Sets",
+    "template": "INNER JOIN $|$ AS\n\tON "
+  },
+  {
+    "trigger": ";lj;",
+    "title": "LEFT JOIN AS ON",
+    "category": "Joins & Sets",
+    "template": "LEFT JOIN $|$ AS\n\tON "
+  },
+  {
+    "trigger": ";rj;",
+    "title": "RIGHT JOIN AS ON",
+    "category": "Joins & Sets",
+    "template": "RIGHT JOIN $|$ AS\n\tON "
+  },
+  {
+    "trigger": ";fj;",
+    "title": "FULL OUTER JOIN AS ON",
+    "category": "Joins & Sets",
+    "template": "FULL OUTER JOIN $|$ AS\n\tON "
+  },
+  {
+    "trigger": ";cj;",
+    "title": "CROSS JOIN AS",
+    "category": "Joins & Sets",
+    "template": "CROSS JOIN $|$ AS"
+  },
+  {
+    "trigger": ";nj;",
+    "title": "NATURAL JOIN AS",
+    "category": "Joins & Sets",
+    "template": "NATURAL JOIN $|$ AS"
+  },
+  {
+    "trigger": ";nlj;",
+    "title": "NATURAL LEFT JOIN AS",
+    "category": "Joins & Sets",
+    "template": "NATURAL LEFT JOIN $|$ AS"
+  },
+  {
+    "trigger": ";nrj;",
+    "title": "NATURAL RIGHT JOIN AS",
+    "category": "Joins & Sets",
+    "template": "NATURAL RIGHT JOIN $|$ AS"
+  },
+  {
+    "trigger": ";u;",
+    "title": "UNION",
+    "category": "Joins & Sets",
+    "template": "UNION"
+  },
+  {
+    "trigger": ";ua;",
+    "title": "UNION ALL",
+    "category": "Joins & Sets",
+    "template": "UNION ALL"
+  },
+  {
+    "trigger": ";exc;",
+    "title": "EXCEPT",
+    "category": "Joins & Sets",
+    "template": "EXCEPT"
+  },
+  {
+    "trigger": ";int;",
+    "title": "INTERSECT",
+    "category": "Joins & Sets",
+    "template": "INTERSECT"
+  },
+  {
+    "trigger": ";lat;",
+    "title": "LATERAL",
+    "category": "Joins & Sets",
+    "template": "LATERAL $|$"
+  },
+  {
+    "trigger": ";us;",
+    "title": "USING",
+    "category": "Joins & Sets",
+    "template": "USING $|$"
+  },
+  {
+    "trigger": ";off;",
+    "title": "OFFSET",
+    "category": "Joins & Sets",
+    "template": "OFFSET $|$"
+  },
+  {
+    "trigger": ";fet;",
+    "title": "FETCH ROW ONLY;",
+    "category": "Joins & Sets",
+    "template": "FETCH $|$ ROW ONLY;"
+  },
+  {
+    "trigger": ";cd;",
+    "title": "CREATE DATABASE ;",
+    "category": "Schema (DDL)",
+    "template": "CREATE DATABASE $|$;"
+  },
+  {
+    "trigger": ";ci;",
+    "title": "CREATE INDEX ON",
+    "category": "Schema (DDL)",
+    "template": "CREATE INDEX $|$\n\tON"
+  },
+  {
+    "trigger": ";ct;",
+    "title": "CREATE TABLE ( );",
+    "category": "Schema (DDL)",
+    "template": "CREATE TABLE $|$ (\n\n);"
+  },
+  {
+    "trigger": ";ctt;",
+    "title": "CREATE TEMP TABLE ( );",
+    "category": "Schema (DDL)",
+    "template": "CREATE TEMP TABLE $|$ (\n\n);"
+  },
+  {
+    "trigger": ";ctas;",
+    "title": "CREATE TABLE AS",
+    "category": "Schema (DDL)",
+    "template": "CREATE TABLE $|$ AS\n"
+  },
+  {
+    "trigger": ";cv;",
+    "title": "CREATE VIEW AS",
+    "category": "Schema (DDL)",
+    "template": "CREATE VIEW $|$ AS\n"
+  },
+  {
+    "trigger": ";ctv;",
+    "title": "CREATE TEMP VIEW AS",
+    "category": "Schema (DDL)",
+    "template": "CREATE TEMP VIEW $|$ AS\n"
+  },
+  {
+    "trigger": ";ad;",
+    "title": "ALTER DATABASE",
+    "category": "Schema (DDL)",
+    "template": "ALTER DATABASE $|$"
+  },
+  {
+    "trigger": ";at;",
+    "title": "ALTER TABLE",
+    "category": "Schema (DDL)",
+    "template": "ALTER TABLE $|$"
+  },
+  {
+    "trigger": ";av;",
+    "title": "ALTER VIEW",
+    "category": "Schema (DDL)",
+    "template": "ALTER VIEW $|$"
+  },
+  {
+    "trigger": ";dd;",
+    "title": "DROP DATABASE ;",
+    "category": "Schema (DDL)",
+    "template": "DROP DATABASE $|$;"
+  },
+  {
+    "trigger": ";di;",
+    "title": "DROP INDEX ;",
+    "category": "Schema (DDL)",
+    "template": "DROP INDEX $|$;"
+  },
+  {
+    "trigger": ";dt;",
+    "title": "DROP TABLE ;",
+    "category": "Schema (DDL)",
+    "template": "DROP TABLE $|$;"
+  },
+  {
+    "trigger": ";co;",
+    "title": "COMMENT '' ON",
+    "category": "Schema (DDL)",
+    "template": "COMMENT '$|$' ON",
+    "note": "Legacy template: PostgreSQL requires COMMENT ON object IS 'text'."
+  },
+  {
+    "trigger": ";tr;",
+    "title": "TRUNCATE TABLE ;",
+    "category": "Schema (DDL)",
+    "template": "TRUNCATE TABLE $|$;"
+  },
+  {
+    "trigger": ";rt;",
+    "title": "RENAME TO",
+    "category": "Schema (DDL)",
+    "template": "RENAME $|$ TO",
+    "note": "Legacy template: PostgreSQL uses ALTER object ... RENAME TO ... ."
+  },
+  {
+    "trigger": ";acol;",
+    "title": "ADD COLUMN ;",
+    "category": "Schema (DDL)",
+    "template": "ADD COLUMN $|$;"
+  },
+  {
+    "trigger": ";dcol;",
+    "title": "DROP COLUMN ;",
+    "category": "Schema (DDL)",
+    "template": "DROP COLUMN $|$;"
+  },
+  {
+    "trigger": ";ai;",
+    "title": "AUTO INCREMENT",
+    "category": "Constraints",
+    "template": "AUTO INCREMENT",
+    "note": "Legacy AUTO INCREMENT wording; adapt to your engine (PostgreSQL uses identity columns)."
+  },
+  {
+    "trigger": ";cons;",
+    "title": "CONSTRAINT",
+    "category": "Constraints",
+    "template": "CONSTRAINT $|$"
+  },
+  {
+    "trigger": ";un;",
+    "title": "UNIQUE ()",
+    "category": "Constraints",
+    "template": "UNIQUE ($|$)"
+  },
+  {
+    "trigger": ";nd;",
+    "title": "NULLS DISTINCT",
+    "category": "Constraints",
+    "template": "NULLS DISTINCT"
+  },
+  {
+    "trigger": ";nnd;",
+    "title": "NULLS NOT DISTINCT",
+    "category": "Constraints",
+    "template": "NULLS NOT DISTINCT"
+  },
+  {
+    "trigger": ";pk;",
+    "title": "PRIMARY KEY",
+    "category": "Constraints",
+    "template": "PRIMARY KEY"
+  },
+  {
+    "trigger": ";fk;",
+    "title": "FOREIGN KEY () REFERENCES",
+    "category": "Constraints",
+    "template": "FOREIGN KEY ($|$) REFERENCES"
+  },
+  {
+    "trigger": ";ch;",
+    "title": "CHECK ()",
+    "category": "Constraints",
+    "template": "CHECK ($|$)"
+  },
+  {
+    "trigger": ";ga;",
+    "title": "GENERATED ALWAYS AS ()",
+    "category": "Constraints",
+    "template": "GENERATED ALWAYS AS ($|$)"
+  },
+  {
+    "trigger": ";gas;",
+    "title": "GENERATED ALWAYS AS () STORED",
+    "category": "Constraints",
+    "template": "GENERATED ALWAYS AS ($|$) STORED"
+  },
+  {
+    "trigger": ";inh;",
+    "title": "INHERITS ()",
+    "category": "Constraints",
+    "template": "INHERITS ($|$)"
+  },
+  {
+    "trigger": ";wo;",
+    "title": "WITHOUT OVERLAPS",
+    "category": "Constraints",
+    "template": "WITHOUT OVERLAPS",
+    "note": "Temporal constraint support depends on database and version."
+  },
+  {
+    "trigger": ";go;",
+    "title": "GRANT OPTION",
+    "category": "Permissions (DCL)",
+    "template": "GRANT OPTION"
+  },
+  {
+    "trigger": ";got;",
+    "title": "GRANT ON TO",
+    "category": "Permissions (DCL)",
+    "template": "GRANT $|$\n\tON\n\tTO"
+  },
+  {
+    "trigger": ";rot;",
+    "title": "REVOKE ON FROM",
+    "category": "Permissions (DCL)",
+    "template": "REVOKE $|$\n\tON\n\tFROM"
+  },
+  {
+    "trigger": ";cs;",
+    "title": "CASCADE;",
+    "category": "Permissions (DCL)",
+    "template": "CASCADE;"
+  },
+  {
+    "trigger": ";ii;",
+    "title": "INSERT INTO ( ) VALUES ( )",
+    "category": "Data Changes (DML)",
+    "template": "INSERT INTO $|$ ( )\n\tVALUES ( )"
+  },
+  {
+    "trigger": ";up;",
+    "title": "UPDATE SET",
+    "category": "Data Changes (DML)",
+    "template": "UPDATE $|$\nSET"
+  },
+  {
+    "trigger": ";df;",
+    "title": "DELETE FROM",
+    "category": "Data Changes (DML)",
+    "template": "DELETE FROM"
+  },
+  {
+    "trigger": ";expl;",
+    "title": "EXPLAIN PLAN FOR",
+    "category": "Data Changes (DML)",
+    "template": "EXPLAIN PLAN FOR\n",
+    "note": "EXPLAIN PLAN FOR is engine-specific; PostgreSQL uses EXPLAIN."
+  },
+  {
+    "trigger": ";lc;",
+    "title": "LOCK IN",
+    "category": "Data Changes (DML)",
+    "template": "LOCK $|$ IN"
+  },
+  {
+    "trigger": ";cpa;",
+    "title": "CREATE PROCEDURE '' AS",
+    "category": "PL/pgSQL",
+    "template": "CREATE PROCEDURE '$|$' AS",
+    "note": "Legacy template: adapt procedure name, parameters, body and language to your engine."
+  },
+  {
+    "trigger": ";do;",
+    "title": "DO $$ $$ language 'plpgsql'",
+    "category": "PL/pgSQL",
+    "template": "DO $$\n$|$\n$$ language 'plpgsql'"
+  },
+  {
+    "trigger": ";beg;",
+    "title": "BEGIN END;",
+    "category": "PL/pgSQL",
+    "template": "BEGIN\n\t$|$\nEND;"
+  },
+  {
+    "trigger": ";crf;",
+    "title": "CREATE OR REPLACE FUNCTION ( ) RETURNS AS $$ $$ language 'plpgsql';",
+    "category": "PL/pgSQL",
+    "template": "CREATE OR REPLACE FUNCTION $|$(\n)\nRETURNS  AS $$\n$$ language 'plpgsql';"
+  },
+  {
+    "trigger": ";cp;",
+    "title": "CALL ();",
+    "category": "PL/pgSQL",
+    "template": "CALL $|$();"
+  },
+  {
+    "trigger": ";dec;",
+    "title": "DECLARE",
+    "category": "PL/pgSQL",
+    "template": "DECLARE\n\t$|$"
+  },
+  {
+    "trigger": ";exe;",
+    "title": "EXECUTE ;",
+    "category": "PL/pgSQL",
+    "template": "EXECUTE $|$;"
+  },
+  {
+    "trigger": ";perf;",
+    "title": "PERFORM ;",
+    "category": "PL/pgSQL",
+    "template": "PERFORM $|$;"
+  },
+  {
+    "trigger": ";bt;",
+    "title": "BEGIN TRANSACTION ;",
+    "category": "Transactions (TCL)",
+    "template": "BEGIN TRANSACTION $|$;"
+  },
+  {
+    "trigger": ";il;",
+    "title": "ISOLATION LEVEL",
+    "category": "Transactions (TCL)",
+    "template": "ISOLATION LEVEL"
+  },
+  {
+    "trigger": ";rc;",
+    "title": "READ COMMITTED",
+    "category": "Transactions (TCL)",
+    "template": "READ COMMITTED"
+  },
+  {
+    "trigger": ";rr;",
+    "title": "REPEATABLE READ",
+    "category": "Transactions (TCL)",
+    "template": "REPEATABLE READ"
+  },
+  {
+    "trigger": ";ru;",
+    "title": "READ UNCOMMITTED",
+    "category": "Transactions (TCL)",
+    "template": "READ UNCOMMITTED"
+  },
+  {
+    "trigger": ";srl;",
+    "title": "SERIALIZABLE",
+    "category": "Transactions (TCL)",
+    "template": "SERIALIZABLE"
+  },
+  {
+    "trigger": ";c;",
+    "title": "COMMIT;",
+    "category": "Transactions (TCL)",
+    "template": "COMMIT;"
+  },
+  {
+    "trigger": ";rb;",
+    "title": "ROLLBACK;",
+    "category": "Transactions (TCL)",
+    "template": "ROLLBACK;"
+  },
+  {
+    "trigger": ";rbt;",
+    "title": "ROLLBACK TO ;",
+    "category": "Transactions (TCL)",
+    "template": "ROLLBACK TO $|$;"
+  },
+  {
+    "trigger": ";save;",
+    "title": "SAVEPOINT",
+    "category": "Transactions (TCL)",
+    "template": "SAVEPOINT $|$"
+  },
+  {
+    "trigger": ";rsave;",
+    "title": "RELEASE SAVEPOINT",
+    "category": "Transactions (TCL)",
+    "template": "RELEASE SAVEPOINT $|$"
+  },
+  {
+    "trigger": ";exp;",
+    "title": "EXCEPTION",
+    "category": "Transactions (TCL)",
+    "template": "EXCEPTION"
+  },
+  {
+    "trigger": ";raisei;",
+    "title": "RAISE INFO ''",
+    "category": "Transactions (TCL)",
+    "template": "RAISE INFO '$|$'"
+  },
+  {
+    "trigger": ";raisee;",
+    "title": "RAISE ERROR ''",
+    "category": "Transactions (TCL)",
+    "template": "RAISE ERROR '$|$'",
+    "note": "Legacy template: PostgreSQL uses RAISE EXCEPTION, not RAISE ERROR."
+  },
+  {
+    "trigger": ";gsd;",
+    "title": "GET STACKED DIAGNOSTICS",
+    "category": "Transactions (TCL)",
+    "template": "GET STACKED DIAGNOSTICS"
+  },
+  {
+    "trigger": ";cpg;",
+    "title": "CREATE PROPERTY GRAPH VERTEX TABLES () EDGE TABLES();",
+    "category": "Property Graphs",
+    "template": "CREATE PROPERTY GRAPH $|$\n\tVERTEX TABLES ()\n\tEDGE TABLES();"
+  },
+  {
+    "trigger": ";gt;",
+    "title": "GRAPH_TABLE ( )",
+    "category": "Property Graphs",
+    "template": "GRAPH_TABLE (\n\n)"
+  },
+  {
+    "trigger": ";m;",
+    "title": "MATCH ()",
+    "category": "Property Graphs",
+    "template": "\n\tMATCH ($|$)"
+  },
+  {
+    "trigger": ";>;",
+    "title": "-[:]-> (:)",
+    "category": "Property Graphs",
+    "template": "\n\t\t-[:$|$]-> (:)"
+  },
+  {
+    "trigger": ";<;",
+    "title": "<-[:]- (:)",
+    "category": "Property Graphs",
+    "template": "\n\t\t<-[:$|$]- (:)"
+  },
+  {
+    "trigger": ";cols;",
+    "title": "COLUMNS ()",
+    "category": "Property Graphs",
+    "template": "\n\t COLUMNS ()"
+  }
+]
